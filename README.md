@@ -4,7 +4,7 @@
 [![Made with Python](https://img.shields.io/badge/Made%20with-Python-blue.svg)](https://www.python.org/)
 [![Jupyter Notebook](https://img.shields.io/badge/Notebook-Jupyter-orange.svg)](https://jupyter.org)
 
-MedLeaf is a Deep Learning-based project that identifies and recommends **organic medicines** using a custom dataset. It aims to enhance awareness of herbal medicine and demonstrates how AI can assist in natural healthcare research and classification.
+MedLeaf is a Deep Learning project designed to identify or recommend organic medicine using a custom dataset. It focuses on using machine learning to aid in herbal/organic medicine awareness and classification.
 
 ---
 
@@ -12,63 +12,65 @@ MedLeaf is a Deep Learning-based project that identifies and recommends **organi
 
 ```bash
 MedLeaf/
-├── MedLeaf.ipynb                        # Main Jupyter Notebook
-├── expanded_organic_medicine_dataset.csv # Custom dataset used for training
-├── LICENSE                              # MIT License
-└── README.md                            # Project documentation
-🚀 Features
-🌱 Identifies and classifies organic medicinal plants
+├── MedLeaf.ipynb                   # Main Jupyter Notebook
+├── expanded_organic_medicine_dataset.csv  # Dataset used
+├── LICENSE                         # MIT License
+└── README.md                       # Project Documentation
+````
 
-🧠 Deep Learning model built with TensorFlow/Keras
+---
 
-📊 Visual insights with Matplotlib and Seaborn
+## 🚀 Features
 
-📁 Works directly with structured .csv data
+* 🔍 Classifies medicinal plants based on structured data
+* 📊 Works on custom `.csv` dataset
+* 🧠 Deep Learning implementation with Keras/TensorFlow
+* 📈 Easy-to-read Jupyter Notebook with visualizations
 
-💡 Clean and well-explained notebook for easy understanding
+---
 
-🛠️ Built With
-Python
+## 🛠️ Built With
 
-TensorFlow / Keras
+* **Python**
+* **TensorFlow / Keras**
+* **Pandas**, **NumPy**, **Matplotlib**, **Seaborn**
+* **Jupyter Notebook**
 
-Pandas
+---
 
-NumPy
+## 📊 Dataset
 
-Matplotlib / Seaborn
+The dataset (`expanded_organic_medicine_dataset.csv`) includes attributes of various medicinal plants. It was manually compiled/extended for better training and classification.
 
-Jupyter Notebook
+---
 
-📊 Dataset
-The dataset (expanded_organic_medicine_dataset.csv) contains structured information about various medicinal plants and their properties.
-It is a custom-compiled dataset, curated and expanded to improve the model’s learning and classification accuracy.
+## 📌 How to Run
 
-⚙️ How to Run
-Clone this repository
+1. Clone the repo
 
-bash
-Copy code
-git clone https://github.com/Ramanavel15/MedLeaf.git
-cd MedLeaf
-Open the Notebook
+   ```bash
+   git clone https://github.com/Ramanavel15/MedLeaf.git
+   cd MedLeaf
+   ```
 
-Launch Jupyter Notebook or VS Code and open MedLeaf.ipynb.
+2. Open the notebook
+   Use Jupyter or VS Code to open `MedLeaf.ipynb`.
 
-Install dependencies
+3. Run all cells after installing required libraries manually.
 
-bash
-Copy code
-pip install -r requirements.txt
-(or install libraries manually inside the notebook if needed)
+---
 
-Run all cells
+## 📄 License
 
-Execute the cells sequentially to train and evaluate the model.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-📄 License
-This project is licensed under the MIT License – see the LICENSE file for details.
+---
 
-✨ Author
-Ramana Vel B V
-GitHub Profile »
+## ✨ Author
+
+* **Ramana Vel B V**
+  [GitHub Profile »](https://github.com/Ramanavel15)
+
+---
+
+
